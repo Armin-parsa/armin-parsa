@@ -1,42 +1,44 @@
 # 👋 Hi, I'm Armin Parsa
 
-💡 Passionate **Full Stack Developer** | 🧠 Tech Enthusiast | 🎯 Lifelong Learner  
-🌍 Based in [Iran]  
-📫 Reach me at: [arminparsa789@gmail.com]
+💻 **Frontend Developer** | 🎨 UI Enthusiast | 🚀 Lifelong Learner  
+🌍 Based in Iran  
+📫 Reach me at: **arminparsa789@gmail.com**
 
 ---
 
 ### 🚀 About Me
-- 🔭 I’m currently working on **exciting open-source projects**
-- 🌱 I’m currently learning **Next.js, TypeScript, and AI integration**
-- 💬 Ask me about **Web Development, React, Node.js, and APIs**
-- ⚡ Fun fact: I love solving problems and building creative web solutions
+
+- 💻 I'm focused on building modern and responsive web applications.
+- 🌱 Currently improving my skills in **React, Next.js, and TypeScript**.
+- 🎨 I enjoy designing user interfaces with **Figma**.
+- 💬 Ask me about **HTML, CSS, JavaScript, React, and Next.js**.
+- ⚡ I love learning new technologies and turning ideas into real projects.
 
 ---
 
 ### 🛠️ Tech Stack
-#### 💻 Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-000?style=flat&logo=typescript)
-![Python](https://img.shields.io/badge/-Python-000?style=flat&logo=python)
 
-#### 🌐 Frontend
-![React](https://img.shields.io/badge/-React-000?style=flat&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat&logo=next.js)
-![HTML5](https://img.shields.io/badge/-HTML5-000?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-000?style=flat&logo=css3)
+#### 🌐 Frontend Development
 
-#### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/-Node.js-000?style=flat&logo=node.js)
-![Express](https://img.shields.io/badge/-Express-000?style=flat&logo=express)
-![MongoDB](https://img.shields.io/badge/-MongoDB-000?style=flat&logo=mongodb)
-![MySQL](https://img.shields.io/badge/-MySQL-000?style=flat&logo=mysql)
+![HTML5](https://img.shields.io/badge/HTML5-000?style=flat&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-000?style=flat&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat&logo=typescript)
+![React](https://img.shields.io/badge/React-000?style=flat&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=next.js)
+
+#### 🎨 Styling & UI
+
+![Bootstrap](https://img.shields.io/badge/Bootstrap-000?style=flat&logo=bootstrap)
+![Sass](https://img.shields.io/badge/Sass-000?style=flat&logo=sass)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000?style=flat&logo=tailwindcss)
+![Figma](https://img.shields.io/badge/Figma-000?style=flat&logo=figma)
 
 #### 🧰 Tools
-![Git](https://img.shields.io/badge/-Git-000?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-000?style=flat&logo=github)
-![VS Code](https://img.shields.io/badge/-VS%20Code-000?style=flat&logo=visual-studio-code)
-![Postman](https://img.shields.io/badge/-Postman-000?style=flat&logo=postman)
+
+![Git](https://img.shields.io/badge/Git-000?style=flat&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-000?style=flat&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-000?style=flat&logo=visualstudiocode)
 
 ---
 
@@ -57,8 +59,11 @@
 ---
 
 ### 🌐 Connect With Me
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat&logo=linkedin)](https://linkedin.com/in/Armin-parsa)
+
 [![Twitter](https://img.shields.io/badge/Twitter-000?style=flat&logo=x)](https://x.com/Armin-parsa)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel)](https://Armin-parsa.vercel.app)
 
 ---
