@@ -1,71 +1,145 @@
-# 👋 Hi, I'm Armin Parsa
+ 
+<div align="center">
 
-💻 **Frontend Developer** | 🎨 UI Enthusiast | 🚀 Lifelong Learner  
-🌍 Based in Iran  
-📫 Reach me at: **arminparsa789@gmail.com**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:112240,100:00B4D8&height=220&section=header&text=Armin%20Parsa&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer&descAlignY=57&descSize=20" width="100%"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications;React+%7C+Next.js+%7C+JavaScript;Creating+Responsive+User+Interfaces;Always+Learning+%26+Building)](https://git.io/typing-svg)
+
+<br/>
+
+<a href="mailto:arminparsa789@gmail.com">
+<img src="https://img.shields.io/badge/Email-00B4D8?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/Armin-parsa">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://x.com/Armin-parsa">
+<img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+<a href="https://Armin-parsa.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-00B4D8?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Armin-parsa&label=Profile%20Views&color=00B4D8&style=flat" alt="Profile Views"/>
+
+</div>
 
 ---
 
-### 🚀 About Me
+## 👋 About Me
 
-- 💻 I'm focused on building modern and responsive web applications.
+Hi! I'm **Armin Parsa**, a Frontend Developer passionate about building modern and responsive web applications.
+
+- 💻 Focused on Frontend Development.
 - 🌱 Currently improving my skills in **React, Next.js, and TypeScript**.
-- 🎨 I enjoy designing user interfaces with **Figma**.
-- 💬 Ask me about **HTML, CSS, JavaScript, React, and Next.js**.
-- ⚡ I love learning new technologies and turning ideas into real projects.
+- 🎨 Interested in UI design and working with **Figma**.
+- ⚙️ Learning Backend Development with **Node.js, Express, and MongoDB**.
+- 🚀 I enjoy building real-world projects and improving my coding skills.
+- 🎯 My goal is to become a Full-Stack Developer.
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-#### 🌐 Frontend Development
+<div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-000?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=flat&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat&logo=typescript)
-![React](https://img.shields.io/badge/React-000?style=flat&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=next.js)
+### 🌐 Frontend Development
 
-#### 🎨 Styling & UI
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />
 
-![Bootstrap](https://img.shields.io/badge/Bootstrap-000?style=flat&logo=bootstrap)
-![Sass](https://img.shields.io/badge/Sass-000?style=flat&logo=sass)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000?style=flat&logo=tailwindcss)
-![Figma](https://img.shields.io/badge/Figma-000?style=flat&logo=figma)
+### 🎨 Styling & UI
 
-#### 🧰 Tools
+<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass,figma" />
 
-![Git](https://img.shields.io/badge/Git-000?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-000?style=flat&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-000?style=flat&logo=visualstudiocode)
+### ⚙️ Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+
+### 🧰 Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
+
+</div>
 
 ---
 
-### 📊 GitHub Stats
+## 🚀 My Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Armin-parsa&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
+### 🛒 Taminchi
+An online shopping platform focused on product discovery, searching, saved items, and ordering.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Armin-parsa&theme=tokyonight" alt="GitHub Streak" />
-</p>
+`React` `JavaScript` `Tailwind CSS` `Express` `MongoDB`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armin-parsa&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+### 🚗 CarHub
+A car discovery application with vehicle browsing, brand filters, search, and detailed car pages.
 
----
+`React` `JavaScript` `React Router` `API`
 
-### 🌐 Connect With Me
+### 💻 DigiStore
+An electronics store project featuring products, categories, and a modern shopping interface.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat&logo=linkedin)](https://linkedin.com/in/Armin-parsa)
-
-[![Twitter](https://img.shields.io/badge/Twitter-000?style=flat&logo=x)](https://x.com/Armin-parsa)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel)](https://Armin-parsa.vercel.app)
+`React` `Tailwind CSS` `Redux Toolkit`
 
 ---
 
-⭐️ From [Armin-parsa](https://github.com/Armin-parsa)
+## 📚 Currently Learning
+
+<div align="center">
+
+`Advanced JavaScript` → `React` → `Next.js` → `TypeScript` → `Node.js` → `Express` → `MongoDB`
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Armin-parsa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A192F&title_color=00B4D8&icon_color=00B4D8&text_color=FFFFFF"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armin-parsa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A192F&title_color=00B4D8&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-streak-stats-eight.vercel.app/?user=Armin-parsa&theme=tokyonight&hide_border=true&background=0A192F&stroke=00B4D8&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="mailto:arminparsa789@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-00B4D8?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/Armin-parsa">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://x.com/Armin-parsa">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://Armin-parsa.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-00B4D8?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+*Keep Learning. Keep Building. Never Stop Growing.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:112240,100:00B4D8&height=120&section=footer"/>
+
+</div>
